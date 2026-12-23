@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ruain Digital Care | Websites, tills and IT for small shops in Canada</title>
+    <meta
+      name="description"
+      content="Websites, tills, online stores, security and IT help for small shops across Canada. Clear prices. Call, text or WhatsApp 647 449 1794."
+    />
+    <meta name="theme-color" content="#14161a" />
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="images/icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ruain Digital Care" />
+    <meta
+      property="og:description"
+      content="Websites, tills, online stores, security and IT help for small shops across Canada. Clear prices. Call, text or WhatsApp 647 449 1794."
+    />
+    <meta property="og:image" content="/images/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Ruain Digital Care",
+        "description": "Websites, tills, online stores, security and IT help for small shops across Canada. Clear prices. Call, text or WhatsApp 647 449 1794.",
+        "telephone": "+1-647-449-1794",
+        "email": "ruainenterprise@gmail.com",
+        "areaServed": { "@type": "Country", "name": "Canada" },
+        "founder": { "@type": "Person", "name": "Rupesh Chaulagain" },
+        "knowsLanguage": ["en", "ne"]
+      }
+    </script>
+    <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/explain.css" />
+    <link rel="stylesheet" href="css/services.css" />
+    <link rel="stylesheet" href="css/mini-pictures.css" />
+    <link rel="stylesheet" href="css/demos.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+  <body data-shop="cafe">
+    <!-- The top of the page -->
+    <div class="hero" id="top">
+      <div id="heroPictures"></div>
+      <header class="container">
+        <a class="logo" href="#top"
+          ><svg viewBox="0 0 100 116" aria-hidden="true">
+            <path
+              d="M50 4 95 19v42c0 27-18 43-45 51C23 104 5 88 5 61V19Z"
+              fill="#0f1217"
+              stroke="#fff"
+              stroke-width="5"
+            />
+            <path d="m16 78 24-34 11 14 13-20 22 38c-6 14-18 23-36 29-17-5-28-14-34-27Z" fill="#c9d0d8" />
+            <path d="m64 38-13 20 7-3 6 7 7-6 5 1Z" fill="#fff" />
+            <path d="m35 15 2 6 5-2-1 7 4 3-7 2-1 5h-4l-1-5-7-2 4-3-1-7 5 2Z" fill="#d8283c" /></svg
+          ><span>Ruain<br />Digital Care</span></a
+        ><a href="#explain">Watch</a><a href="#services">Services</a><a href="#about">About</a
+        ><a class="btn" href="#contact">Contact me</a>
+      </header>
+      <div class="container hero-text">
+        <h1>
+          <label for="shopName">Here's what I'd do for</label
+          ><input id="shopName" maxlength="22" autocomplete="organization" spellcheck="false" placeholder="Your Shop" />
+        </h1>
+        <p>
+          I'm Rupesh. I set up websites, tills, online stores and security for small shops across Canada. Type your
+          shop's name to see it on yours.
+        </p>
+        <div class="chips" id="shopTypes" role="group" aria-label="What you sell"></div>
+        <div class="hero-buttons">
+          <a class="btn" href="#services">See my services</a
+          ><button class="btn outline" id="watchButton">Watch, 1 minute</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- The black menu bar. Its links are in js/content.js -->
+    <nav aria-label="Page"><div class="container" id="menu"></div></nav>
+
+    <!-- The presenter video -->
+    <section class="explain" id="explain">
+      <div class="container columns">
+        <div class="presenter" id="presenter">
+          <video
+            id="presenterVideo"
+            src="video/presenter.mp4"
+            poster="images/presenter-cover.jpg"
+            preload="none"
+            playsinline
+          ></video
+          ><button id="presenterPlay">
+            <span
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l18-10z" /></svg>Play, 1 minute</span
+            >
+          </button>
+        </div>
+        <div>
+          <h2>Let me explain</h2>
+          <div class="transcript" id="transcript">
+            <button data-start="0.1">
+              <b>Hello</b><span>I look after the digital side of small shops all across Canada.</span></button
+            ><button data-start="5.6">
+              <b>Getting found</b
+              ><span>Your coffee is great. But people search nearby, and they don't find you.</span></button
+            ><button data-start="11.7">
+              <b>Website and Google</b
+              ><span
+                >I build you a website that works on a phone, and I fix your Google listing: hours, photos,
+                everything.</span
+              ></button
+            ><button data-start="19">
+              <b>The counter</b
+              ><span
+                >I set up your till, your printer and your Wi-Fi, and we test a real sale before I finish.</span
+              ></button
+            ><button data-start="26.2">
+              <b>Selling more</b
+              ><span>I open your Amazon or eBay store, and film short videos for Instagram and TikTok.</span></button
+            ><button data-start="33.6">
+              <b>Staying safe</b
+              ><span
+                >If someone steals your password, your phone asks you first. You tap no, and they're out.</span
+              ></button
+            ><button data-start="40.4">
+              <b>Knowing your numbers</b
+              ><span>Every month you get a simple report: what sold, what didn't, and what to try next.</span></button
+            ><button data-start="45.8">
+              <b>The deal</b
+              ><span>You see one price, in writing, before I start. Everything stays in your name.</span></button
+            ><button data-start="51">
+              <b>Your turn</b><span>What should we fix first? Pick it on this page, and send me your plan.</span>
+            </button>
+          </div>
+          <p class="small-note">The cartoon and the voice are computer-made. When you call, you get me.</p>
+        </div>
+      </div>
+    </section>
+    <main>
+      <!-- The services. Names, prices and texts are in js/content.js -->
+      <div id="services">
+        <section class="service-picker">
+          <div class="container">
+            <h2 class="i-can">
+              <span class="visually-hidden">What I can do for you</span><span aria-hidden="true">I can</span
+              ><span class="rolling-line" id="rollingLine" aria-hidden="true"></span>
+            </h2>
+            <div class="picker-row">
+              <p>Pick a service and try it on this page.</p>
+              <button class="tour-button" id="tourButton">Pause</button>
+            </div>
+            <div class="service-menu" id="serviceMenu" role="group" aria-label="Services"></div>
+          </div>
+        </section>
+        <div id="serviceDemos">
+          <!-- Demo: website -->
+          <section id="website" class="wide">
+            <div class="container">
+              <div class="service-info"></div>
+              <div class="compare" id="compare">
+                <div class="old-site" aria-hidden="true">
+                  <b data-shop-name></b>Welcome to our web site!!<i>image not found</i><u>Click here</u> for hours (last
+                  updated 2014)<br />Best viewed on a desktop computer
+                </div>
+                <div class="new-site" aria-hidden="true">
+                  <div class="site-menu">
+                    <b data-shop-name></b><span data-site="menu"></span><span>Hours</span><span>Find us</span>
+                  </div>
+                  <div class="site-name display" data-shop-name></div>
+                  <p data-site="tagline"></p>
+                  <em data-site="button"></em>
+                </div>
+                <div class="compare-handle"></div>
+                <input
+                  id="compareSlider"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Compare the old website with the new one"
+                />
+              </div>
+              <div class="compare-labels">
+                <span>What I'd build</span><span>Drag to compare</span><span>An old site</span>
+              </div>
+              <div class="view-switch" role="group" aria-label="Screen size">
+                <button data-screen="computer" aria-pressed="true">Computer</button
+                ><button data-screen="phone" aria-pressed="false">Phone</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Demo: till -->
+          <section id="till" class="soft">
+            <div class="container columns">
+              <div class="service-info"></div>
+              <div class="stage till">
+                <div class="till-pad">
+                  <div class="till-keys" id="tillKeys"></div>
+                  <div class="till-total"><span>Total</span><b class="display" id="tillTotal"></b></div>
+                  <button id="takePayment">Take payment</button>
+                </div>
+                <div>
+                  <div class="slot"></div>
+                  <div class="receipt-window"><div class="receipt" id="receipt" aria-live="polite"></div></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Demo: online selling -->
+          <section id="online">
+            <div class="container columns text-on-right">
+              <div class="stage">
+                <div class="listing" id="listing">
+                  <div class="photo"></div>
+                  <div class="listing-text">
+                    <h3 id="listingTitle"></h3>
+                    <div class="seller">Sold by <span data-shop-name></span></div>
+                    <div class="listing-price display" id="listingPrice"></div>
+                    <ul id="listingPoints"></ul>
+                  </div>
+                </div>
+                <div class="fee">
+                  <label for="priceSlider"><span>Try a price</span><span id="priceValue"></span></label
+                  ><input id="priceSlider" type="range" min="10" max="250" />
+                  <div class="fee-split" aria-live="polite">
+                    <span id="youKeep"></span><span id="marketplaceFee"></span>
+                  </div>
+                </div>
+                <p class="fee-note">
+                  Example with a 15% marketplace fee, before shipping. I work out the real fee for your product.
+                </p>
+              </div>
+              <div class="service-info"></div>
+            </div>
+          </section>
+
+          <!-- Demo: security -->
+          <section id="security">
+            <div class="container columns">
+              <div class="service-info"></div>
+              <div class="security-demo">
+                <div class="laptop" id="laptop">
+                  <strong>Someone has your password</strong>
+                  <div class="field" id="ownerEmail"></div>
+                  <div class="field" id="passwordDots" aria-label="Password"></div>
+                  <button class="btn" id="thiefButton">Sign in as the thief</button>
+                  <div class="signin-result" id="signInResult" role="status"></div>
+                </div>
+                <div class="owner-phone" id="ownerPhone">
+                  <div class="clock display" aria-hidden="true">2:14</div>
+                  <div class="phone-alert" id="phoneAlert">
+                    New sign-in to <span data-shop-name></span>. Is this you?<button class="btn" id="blockButton">
+                      No, block it</button
+                    ><button class="btn outline" id="allowButton">Yes, it's me</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Demo: short videos -->
+          <section id="video">
+            <div class="container columns text-on-right">
+              <div class="stage">
+                <div class="video-demo" id="videoDemo">
+                  <div class="video-frame" aria-hidden="true">
+                    <div class="clip clip-1"></div>
+                    <div class="clip clip-2"></div>
+                    <div class="clip clip-3"></div>
+                    <div class="caption display caption-1"><span id="videoCaption1"></span></div>
+                    <div class="caption display caption-2"><span id="videoCaption2"></span></div>
+                    <div class="caption display caption-3"><span data-shop-name></span></div>
+                  </div>
+                  <div>
+                    <div class="chips" role="group" aria-label="Video version">
+                      <button data-video="raw">Raw clip</button
+                      ><button data-video="edit" aria-pressed="true">My edit</button>
+                    </div>
+                    <div class="timeline" aria-hidden="true">
+                      <div><span>Clip 1</span><span>Clip 2</span><span>Clip 3</span></div>
+                      <div><span>Text</span><span>Text</span><span>Name</span></div>
+                    </div>
+                    <button class="btn" id="videoPause">Pause</button>
+                  </div>
+                </div>
+              </div>
+              <div class="service-info"></div>
+            </div>
+          </section>
+
+          <!-- Demo: monthly care -->
+          <section id="care" class="wide">
+            <div class="container">
+              <div class="service-info"></div>
+              <div class="stage">
+                <div class="calendar" id="careCalendar"></div>
+                <p id="careNote" role="status"></p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Demos: Google, logo, AI and reports share this section -->
+          <section id="moreDemos">
+            <div class="container">
+              <div class="columns">
+                <div class="service-info" id="moreInfo"></div>
+                <div class="stage" id="moreStage">
+                  <!-- Shown for a service that has no demo -->
+                  <div class="demo-panel photo" data-demo="none"></div>
+                  <div class="demo-panel" data-demo="google">
+                    <div class="search-box" id="googleSearch"></div>
+                    <div class="results" id="googleResults"></div>
+                    <div class="pills" id="googleFixes" role="group" aria-label="Fix the listing"></div>
+                  </div>
+                  <div class="demo-panel" data-demo="brand">
+                    <div class="brand-preview" id="brandPreview"></div>
+                    <div class="pills" id="logoShapes" role="group" aria-label="Logo shape"></div>
+                    <div class="pills swatches" id="logoColours" role="group" aria-label="Logo colours"></div>
+                  </div>
+                  <div class="demo-panel" data-demo="ai">
+                    <div class="chat" id="aiChat" aria-live="polite"></div>
+                    <div class="pills" id="aiQuestions" role="group" aria-label="Customer questions"></div>
+                  </div>
+                  <div class="demo-panel" data-demo="reports">
+                    <div class="pills" id="reportTabs" role="group" aria-label="Report"></div>
+                    <div class="bars" id="reportBars"></div>
+                    <p id="reportAdvice" role="status"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="next-service"><button class="btn outline" id="nextService"></button></div>
+      </div>
+
+      <!-- How it works -->
+      <section id="how">
+        <div class="container">
+          <h2>How it works</h2>
+          <ol class="steps">
+            <li><b class="display">Talk</b>About 30 minutes, by video call or at your shop.</li>
+            <li><b class="display">Price</b>One number in writing, the same day.</li>
+            <li><b class="display">Work</b>Weekly updates. You approve it before it goes live.</li>
+            <li><b class="display">Handover</b>I show you how it works, with 14 days of free fixes.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- The one-minute check-up. Its questions are in js/content.js -->
+      <section id="check">
+        <div class="container">
+          <h2>Check your shop in one minute</h2>
+          <p class="section-intro">
+            Eight quick questions. You see what's fine and what I'd fix first. Your answers stay on this page.
+          </p>
+          <div class="columns text-on-right">
+            <ul class="check-questions" id="checkQuestions"></ul>
+            <div class="stage check-result">
+              <div class="score-ring">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <circle class="ring-track" cx="50" cy="50" r="42" />
+                  <circle class="ring-value" id="scoreRing" cx="50" cy="50" r="42" />
+                </svg>
+                <div role="status">
+                  <div class="display" id="scoreText"></div>
+                  <div id="scoreNote"></div>
+                </div>
+              </div>
+              <ul id="scoreFixes"></ul>
+              <button class="btn" id="addFixes">Add these fixes to my plan</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Starter plans. They are in js/content.js -->
+      <section id="start">
+        <div class="container">
+          <h2>Not sure where to start?</h2>
+          <div class="starter-plans" id="starterPlans"></div>
+        </div>
+      </section>
+
+      <!-- The full list. It is in js/content.js -->
+      <section id="all">
+        <div class="container">
+          <div class="list-heading">
+            <h2>Everything I can do for you</h2>
+            <label for="problemSearch"
+              >What's bothering you?<input
+                id="problemSearch"
+                autocomplete="off"
+                maxlength="60"
+                placeholder="Try wifi, printer or Amazon"
+            /></label>
+          </div>
+          <div class="pills" id="problemButtons" role="group" aria-label="Common problems"></div>
+          <p id="searchResult" role="status"></p>
+          <div class="full-list" id="fullList"></div>
+          <button class="btn outline" id="fullListToggle"></button>
+        </div>
+      </section>
+
+      <!-- About you and your work history -->
+      <section id="about">
+        <div class="container">
+          <div class="columns">
+            <h2>You deal with me, start to finish</h2>
+            <div class="about-text">
+              <p>
+                I'm a software engineer from Nepal, based in Ontario. I work with shops across Canada, in person nearby
+                and by video call everywhere else. I've written software, run a company's computers and website, and
+                made its ads and graphics. Now I do all of that for small shops.
+              </p>
+              <p>
+                I hold the CCNA, CompTIA A+, AWS Cloud Practitioner and Azure AZ-900 certifications. Your website,
+                domain and logins always stay in your name. We can talk in English or Nepali.
+              </p>
+            </div>
+            <div class="waving">
+              <img src="images/wave.webp" alt="Cartoon of Rupesh waving" loading="lazy" width="460" height="428" />
+            </div>
+          </div>
+          <ol class="work-history" id="workHistory">
+            <li style="--n: 0">
+              <span class="display">2020</span><b>Software engineer, Kathmandu</b>Building software for a tech company.
+            </li>
+            <li style="--n: 1">
+              <span class="display">2021</span><b>Software engineer for a Tokyo company</b>I built tools that forecast
+              numbers and read text from scanned pages, for Japanese businesses.
+            </li>
+            <li style="--n: 2">
+              <span class="display">2024</span><b>IT and web, Mississauga</b>Networks, computers, WordPress sites, ads,
+              product graphics and sales reports for a parts company.
+            </li>
+            <li style="--n: 3">
+              <span class="display">Now</span><b>Working for small shops</b>In my own time I'm building a photo
+              screensaver app for Android TV and a note-keeping app.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Questions and answers -->
+      <section id="questions">
+        <div class="container faq">
+          <h2>Fair questions</h2>
+          <div>
+            <details open>
+              <summary>Who owns the website and accounts?</summary>
+              <p>
+                You do. The domain, website, seller accounts and logins are all in your name. If we stop working
+                together, you keep everything.
+              </p>
+            </details>
+            <details>
+              <summary>What do I pay, and when?</summary>
+              <p>
+                For setup work, half to start and half when it's done. Monthly work is billed each month. You get the
+                price in writing before I begin.
+              </p>
+            </details>
+            <details>
+              <summary>What costs extra?</summary>
+              <p>
+                Domains, hosting, hardware, subscriptions and ad spend. Those bills go straight to you, so you see the
+                real cost.
+              </p>
+            </details>
+            <details>
+              <summary>Can you get me to the top of Google?</summary>
+              <p>
+                Nobody can promise that, and I'd be careful of anyone who does. I can fix the things that help: correct
+                hours, good photos, a fast website and clear pages.
+              </p>
+            </details>
+            <details>
+              <summary>When would it pay for itself?</summary>
+              <div class="payback">
+                <div>
+                  <label for="profitSlider"
+                    ><span>What you make on one sale, after costs</span><span id="profitValue"></span></label
+                  ><input id="profitSlider" type="range" min="2" max="150" /><label for="salesSlider"
+                    ><span>Extra sales a week</span><span id="salesValue"></span></label
+                  ><input id="salesSlider" type="range" min="1" max="40" />
+                </div>
+                <div class="stage">
+                  <div class="display" id="paybackWeeks" role="status"></div>
+                  <p id="paybackNote"></p>
+                  <div class="payback-grid" id="paybackGrid" aria-hidden="true"></div>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>What if something breaks later?</summary>
+              <p>
+                For 14 days after handover I fix problems with my work for free. After that, monthly care covers updates
+                and an hour of remote help.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact. Your details are in js/content.js -->
+      <section id="contact">
+        <div class="container">
+          <h2>Talk to me</h2>
+          <p class="lead">
+            Message, call or email, from anywhere in Canada. You'll be talking to me, not a call centre.
+          </p>
+          <div class="contact-cards">
+            <a
+              class="contact-card"
+              target="_blank"
+              rel="noopener"
+              href="https://wa.me/16474491794"
+              data-contact-link="whatsapp"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 20.5 5.2 16A8.5 8.5 0 1 1 8.4 19.200Z" />
+                <path
+                  d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.700-2.200-1.200-1 .9c-.9-.4-1.800-1.300-2.200-2.200l.9-1-1.200-2.200Z"
+                  class="filled-shape"
+                /></svg
+              ><span><b>WhatsApp</b><span data-contact="phone">647 449 1794</span></span></a
+            ><a class="contact-card" href="tel:+16474491794" data-contact-link="phone"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M5 4h4l1.500 4.500L8 10.500a12 12 0 0 0 5.500 5.500l2-2.500L20 15v4c0 .6-.4 1-1 1A15 15 0 0 1 4 5c0-.6.4-1 1-1Z"
+                /></svg
+              ><span><b>Call or text</b><span data-contact="phone">647 449 1794</span></span></a
+            ><a class="contact-card" href="mailto:ruainenterprise@gmail.com" data-contact-link="email"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 6h18v12H3z" />
+                <path d="m3.500 6.500 8.500 7 8.500-7" /></svg
+              ><span><b>Email</b><span data-contact="email">ruainenterprise@gmail.com</span></span></a
+            >
+          </div>
+          <div class="columns">
+            <div>
+              <h3 class="display small-heading">Or send me your plan</h3>
+              <label for="customerName">Your name<input id="customerName" autocomplete="name" maxlength="80" /></label
+              ><label for="customerProblem"
+                >What needs fixing first?<input id="customerProblem" maxlength="200"
+              /></label>
+              <div class="best-time">
+                Best time to talk
+                <div class="pills" id="bestTime" role="group" aria-label="Best time to talk">
+                  <button data-time="morning">Morning</button><button data-time="afternoon">Afternoon</button
+                  ><button data-time="evening">Evening</button>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div id="message"></div>
+              <p class="privacy-note">This page doesn't save what you type. Nothing is sent until you press send.</p>
+              <div class="send-buttons">
+                <a
+                  class="btn"
+                  id="sendWhatsapp"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/16474491794"
+                  data-contact-link="whatsapp"
+                  >Send on WhatsApp</a
+                ><a class="btn outline-light" id="sendText">Text it</a
+                ><a class="btn outline-light" id="sendEmail">Email it</a
+                ><button class="btn outline-light" id="copyMessage">Copy it</button>
+              </div>
+              <p id="messageStatus" role="status"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer">
+        <div><b>Ruain Digital Care</b>Rupesh Chaulagain<br />Ontario, working across Canada</div>
+        <div>
+          <a href="tel:+16474491794" data-contact-link="phone" data-contact="phone">647 449 1794</a><br /><a
+            href="https://wa.me/16474491794"
+            data-contact-link="whatsapp"
+            target="_blank"
+            rel="noopener"
+            >WhatsApp</a
+          ><br /><a href="mailto:ruainenterprise@gmail.com" data-contact-link="email" data-contact="email"
+            >ruainenterprise@gmail.com</a
+          >
+        </div>
+        <p>
+          The shops, products and prices inside the demos are made up. My prices are in Canadian dollars. Domains,
+          hosting, hardware, subscriptions and ad spend are billed to you directly.
+        </p>
+      </div>
+    </footer>
+
+    <!-- The green button that follows the visitor -->
+    <a
+      class="whatsapp-button"
+      id="whatsappButton"
+      target="_blank"
+      rel="noopener"
+      href="https://wa.me/16474491794"
+      data-contact-link="whatsapp"
+      aria-label="Message me on WhatsApp"
+      ><svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 20.5 5.2 16A8.5 8.5 0 1 1 8.4 19.200Z" />
+        <path
+          d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.700-2.200-1.200-1 .9c-.9-.4-1.800-1.300-2.200-2.200l.9-1-1.200-2.200Z"
+          class="filled-shape"
+        /></svg
+      ><span>WhatsApp</span></a
+    >
+
+    <!-- The bar that shows the chosen services -->
+    <div id="planBar" role="region" aria-label="Your plan">
+      <div><b id="planNames"></b><span id="planPrice"></span></div>
+      <a class="btn" href="#contact">Send plan</a>
+    </div>
+
+    <!-- Start with js/content.js: it holds the prices, services and contact details. -->
+    <script src="js/content.js"></script>
+    <script src="js/helpers.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/mini-pictures.js"></script>
+    <script src="js/demos/website.js"></script>
+    <script src="js/demos/till.js"></script>
+    <script src="js/demos/online.js"></script>
+    <script src="js/demos/security.js"></script>
+    <script src="js/demos/video.js"></script>
+    <script src="js/demos/care.js"></script>
+    <script src="js/demos/google.js"></script>
+    <script src="js/demos/brand.js"></script>
+    <script src="js/demos/ai.js"></script>
+    <script src="js/demos/reports.js"></script>
+    <script src="js/plan.js"></script>
+    <script src="js/checkup.js"></script>
+    <script src="js/full-list.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/presenter.js"></script>
+    <script src="js/services.js"></script>
+    <script src="js/hero.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

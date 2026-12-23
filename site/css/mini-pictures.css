@@ -1,0 +1,267 @@
+/*
+  The small pictures on the service buttons (drawn in js/mini-pictures.js).
+  They stand still until the button has the class "playing" (the tour) or "hovered" (the mouse).
+*/
+
+.service-menu .mini {
+  width: calc(100% + 32px);
+  margin: -14px -16px 8px;
+  max-width: none;
+  display: block;
+  border-radius: 7px 7px 0 0;
+}
+.service-menu button {
+  overflow: hidden;
+  justify-content: flex-start;
+}
+.service-menu button.playing {
+  box-shadow: 0 0 0 4px var(--ink);
+  transform: translateY(-5px);
+}
+.mini * {
+  transform-box: fill-box;
+}
+
+/* Website: the old page slides away. */
+.mini-website .old {
+  transform: scaleX(0);
+  transform-origin: right;
+}
+:is(.playing, .hovered) .mini-website .old {
+  animation: mini-wipe 1.6s cubic-bezier(0.6, 0, 0.2, 1) both;
+}
+@keyframes mini-wipe {
+  0%,
+  25% {
+    transform: none;
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+/* Till: the receipt prints. */
+:is(.playing, .hovered) .mini-till .receipt {
+  animation: mini-print 1.5s steps(12) both;
+}
+@keyframes mini-print {
+  from {
+    transform: translateY(-105%);
+  }
+}
+
+/* Online selling: orders arrive. */
+:is(.playing, .hovered) .mini-online .order {
+  animation: mini-order 0.6s cubic-bezier(0.2, 1.3, 0.4, 1) both;
+}
+:is(.playing, .hovered) .mini-online .two {
+  animation-delay: 0.7s;
+}
+@keyframes mini-order {
+  from {
+    transform: translateX(-150%);
+  }
+}
+
+/* Security: the lock closes. */
+.mini-security .alarm {
+  opacity: 0;
+}
+:is(.playing, .hovered) .mini-security .shackle {
+  animation: mini-lock 1s both;
+}
+:is(.playing, .hovered) .mini-security .alarm {
+  transform-origin: center;
+  animation: mini-ring 0.8s 0.9s both;
+}
+@keyframes mini-lock {
+  0%,
+  45% {
+    transform: translateY(-11px);
+  }
+  80% {
+    transform: translateY(3px);
+  }
+}
+@keyframes mini-ring {
+  0% {
+    opacity: 1;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+}
+
+/* Video: it plays, and the caption lands. */
+:is(.playing, .hovered) .mini-video .scene {
+  transform-origin: center;
+  animation: mini-zoom 2s ease-in-out both;
+}
+:is(.playing, .hovered) .mini-video .caption {
+  transform-origin: center;
+  animation: mini-pop 0.4s 0.5s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+.mini-video .progress {
+  stroke-dasharray: 36;
+  stroke-dashoffset: 18;
+}
+:is(.playing, .hovered) .mini-video .progress {
+  animation: mini-progress 2s linear both;
+}
+@keyframes mini-zoom {
+  50% {
+    transform: scale(1.18) rotate(-5deg);
+  }
+}
+@keyframes mini-pop {
+  from {
+    transform: scale(0);
+  }
+}
+@keyframes mini-progress {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Monthly care: the days get ticked. */
+.mini .tick {
+  stroke-dasharray: 60;
+}
+:is(.playing, .hovered) .mini .tick {
+  animation: mini-tick 0.5s calc(var(--n) * 0.16s) both;
+}
+@keyframes mini-tick {
+  from {
+    stroke-dashoffset: 60;
+  }
+}
+
+/* Google: your shop climbs to the top. */
+:is(.playing, .hovered) .mini-google .you {
+  animation: mini-climb 1.1s 0.3s cubic-bezier(0.5, 0, 0.2, 1) both;
+}
+:is(.playing, .hovered) .mini-google .rival {
+  animation: mini-drop 1.1s 0.3s cubic-bezier(0.5, 0, 0.2, 1) both;
+}
+@keyframes mini-climb {
+  from {
+    transform: translateY(48px);
+  }
+}
+@keyframes mini-drop {
+  from {
+    transform: translateY(var(--from));
+  }
+}
+
+/* Logo: three ideas, then the one that fits. */
+.mini-brand .two,
+.mini-brand .three {
+  opacity: 0;
+}
+:is(.playing, .hovered) .mini-brand .logo-shape {
+  transform-origin: center;
+  animation: mini-idea 2.1s both;
+}
+:is(.playing, .hovered) .mini-brand .two {
+  animation-name: mini-idea-two;
+}
+:is(.playing, .hovered) .mini-brand .three {
+  animation-name: mini-idea-three;
+}
+@keyframes mini-idea {
+  0%,
+  28% {
+    opacity: 1;
+    transform: none;
+  }
+  32%,
+  88% {
+    opacity: 0;
+    transform: scale(0.6) rotate(-20deg);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes mini-idea-two {
+  0%,
+  28% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  36%,
+  56% {
+    opacity: 1;
+    transform: none;
+  }
+  60%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes mini-idea-three {
+  0%,
+  56% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  64%,
+  84% {
+    opacity: 1;
+    transform: none;
+  }
+  88%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* AI: a question comes in, and the answer writes itself. */
+:is(.playing, .hovered) .mini-ai .bubble {
+  transform-origin: left bottom;
+  animation: mini-pop 0.4s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+:is(.playing, .hovered) .mini-ai .two {
+  transform-origin: right bottom;
+  animation-delay: 0.5s;
+}
+.mini-ai .writing {
+  stroke-dasharray: 52;
+}
+:is(.playing, .hovered) .mini-ai .writing {
+  animation: mini-write 0.6s 0.9s linear both;
+}
+:is(.playing, .hovered) .mini-ai .later {
+  animation-delay: 1.5s;
+}
+@keyframes mini-write {
+  from {
+    stroke-dashoffset: 52;
+  }
+}
+
+/* Reports: the bars grow. */
+:is(.playing, .hovered) .mini-reports .bar {
+  transform-origin: bottom;
+  animation: mini-grow 0.6s calc(var(--n) * 0.11s) cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+@keyframes mini-grow {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .service-menu .mini {
+    width: calc(100% + 26px);
+    margin: -12px -13px 6px;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ruain-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Ruain Digital Care",
+  "scripts": {
+    "start": "npx --yes serve site",
+    "format": "npx --yes prettier --write \"site/**/*.{html,css,js}\"",
+    "deploy": "npx --yes wrangler pages deploy site"
+  }
+}

@@ -1,0 +1,275 @@
+/* Contact section, plan bar, WhatsApp button and footer. */
+
+:is(#security, #contact) :focus-visible {
+  outline-color: #fff;
+}
+#contact {
+  background: var(--ink);
+  color: #fff;
+}
+#contact .columns {
+  align-items: start;
+  margin-top: 0;
+}
+#contact label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+#contact input {
+  display: block;
+  width: 100%;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid #fff;
+  min-height: 48px;
+  font-size: 21px;
+  border-radius: 0;
+}
+#message {
+  background: #fff;
+  color: var(--ink);
+  border-radius: 12px 12px 12px 0;
+  padding: 26px;
+  min-height: 200px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#contact .btn {
+  background: #fff;
+  color: var(--ink);
+}
+#contact .btn:hover {
+  background: #d5dae0;
+}
+footer {
+  background: var(--ink);
+  color: #aeb6c0;
+  font-size: 16px;
+  padding-bottom: 120px;
+}
+#planBar {
+  position: fixed;
+  z-index: 30;
+  left: 50%;
+  bottom: 14px;
+  width: min(780px, calc(100% - 24px));
+  transform: translate(-50%, 160%);
+  visibility: hidden;
+  transition:
+    transform 0.45s cubic-bezier(0.2, 1.1, 0.4, 1),
+    visibility 0.45s;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 12px;
+  box-shadow:
+    0 0 0 2px var(--ink),
+    0 14px 34px #0005;
+  padding: 10px 10px 10px 20px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  line-height: 1.3;
+}
+#planBar.showing {
+  transform: translate(-50%, 0);
+  visibility: visible;
+}
+#planBar > div {
+  margin-right: auto;
+}
+#planBar b {
+  display: block;
+}
+#planBar .btn {
+  flex: none;
+}
+#contact .pills {
+  margin: 12px 0 0;
+}
+#contact .pills [aria-pressed='true'] {
+  background: #fff;
+  color: var(--ink);
+  border-color: #fff;
+}
+#planBar.bounce {
+  animation: bounce 0.45s;
+}
+.lead {
+  font-size: 20px;
+  margin-top: 16px;
+  max-width: 46ch;
+}
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 36px 0 70px;
+}
+.contact-card {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  min-height: 112px;
+  padding: 20px 24px;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 1.35;
+  transition: transform 0.3s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+.contact-card:first-child {
+  background: #1f7a4d;
+  color: #fff;
+}
+.contact-card:hover {
+  transform: translateY(-6px);
+}
+.contact-card b {
+  display: block;
+  font: 800 24px/1.1 var(--display-font);
+  margin-bottom: 6px;
+}
+.contact-card svg,
+.whatsapp-button svg {
+  width: 40px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.filled-shape {
+  fill: currentColor;
+  stroke: none;
+}
+.small-heading {
+  font-size: 28px;
+  margin: 0 0 26px;
+}
+.send-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+#contact #sendWhatsapp {
+  background: #1f7a4d;
+  color: #fff;
+}
+#contact #sendWhatsapp:hover {
+  background: #28905c;
+}
+#contact .outline-light {
+  background: none;
+  color: #fff;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+#contact .outline-light:hover {
+  background: #fff;
+  color: var(--ink);
+}
+#messageStatus {
+  min-height: 28px;
+  margin-top: 10px;
+}
+.footer {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  gap: 26px 70px;
+  border-top: 1px solid #3a414c;
+  padding-top: 34px;
+}
+.footer b {
+  display: block;
+  color: #fff;
+  font-size: 18px;
+}
+.footer a {
+  color: #fff;
+  display: inline-block;
+  padding: 3px 0;
+}
+.whatsapp-button {
+  position: fixed;
+  z-index: 29;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1f7a4d;
+  color: #fff;
+  border-radius: 99px;
+  padding: 11px 20px 11px 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 24px #0005;
+  transition:
+    transform 0.4s cubic-bezier(0.2, 1.2, 0.4, 1),
+    visibility 0.4s;
+}
+.whatsapp-button svg {
+  width: 30px;
+}
+.whatsapp-button:hover {
+  transform: scale(1.06);
+}
+.whatsapp-button.raised {
+  transform: translateY(-84px);
+}
+.whatsapp-button.hidden {
+  transform: translateY(120px);
+  visibility: hidden;
+}
+
+/* Movements */
+@keyframes bounce {
+  40% {
+    transform: translate(-50%, -12px) scale(1.03);
+  }
+}
+
+.best-time {
+  font-weight: 600;
+}
+.privacy-note {
+  font-size: 16px;
+  color: #c2c9d2;
+  margin-top: 10px;
+}
+
+/* Smaller screens and reduced movement */
+@media (max-width: 900px) {
+  .contact-cards {
+    grid-template-columns: minmax(0, 1fr);
+    margin-bottom: 54px;
+  }
+  .contact-card {
+    min-height: 88px;
+  }
+  .footer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .whatsapp-button span {
+    display: none;
+  }
+  .whatsapp-button {
+    padding: 13px;
+  }
+  .whatsapp-button.raised {
+    transform: translateY(-124px);
+  }
+}
+@media (max-width: 560px) {
+  #planBar {
+    font-size: 16px;
+    padding-left: 16px;
+  }
+  #planBar .btn {
+    padding-inline: 16px;
+  }
+}
